@@ -1,0 +1,6 @@
+export enum UserType {
+    INDIVIDUAL = 'INDIVIDUAL',    
+    PROFESSIONAL = 'PROFESSIONAL', 
+    ENTERPRISE = 'ENTERPRISE',     
+    GUEST = 'GUEST'
+}
